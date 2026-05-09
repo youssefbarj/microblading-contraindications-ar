@@ -8,42 +8,42 @@ import Image from "next/image"
 const skinProblems = [
   {
     id: 1,
-    title: "MILD ACNE",
-    subtitle: "Skin Imperfections",
+    title: "حب الشباب الخفيف",
+    subtitle: "عيوب البشرة",
     image: "/images/acne-legere.png",
-    alt: "Mild acne on the face",
-    description: "Effective treatment for blemishes and inflammation",
-    benefits: ["Reduced inflammation", "Smoother skin", "Scar prevention"],
+    alt: "حب الشباب الخفيف على الوجه",
+    description: "علاج فعّال للبثور والالتهابات",
+    benefits: ["تقليل الالتهاب", "بشرة أكثر نعومة", "الوقاية من الندوب"],
     color: "from-red-100 to-pink-100",
   },
   {
     id: 2,
-    title: "PIGMENTATION SPOTS",
-    subtitle: "Hyperpigmentation",
+    title: "بقع التصبّغ",
+    subtitle: "فرط التصبّغ",
     image: "/images/taches-pigmentaires.png",
-    alt: "Pigmentation spots on the skin",
-    description: "Elimination of dark spots and evening out of skin tone",
-    benefits: ["Even skin tone", "Restored radiance", "Reduced spots"],
+    alt: "بقع التصبّغ على البشرة",
+    description: "إزالة البقع الداكنة وتوحيد لون البشرة",
+    benefits: ["لون بشرة موحّد", "إشراقة مستعادة", "تقليل البقع"],
     color: "from-amber-100 to-orange-100",
   },
   {
     id: 3,
-    title: "DULL COMPLEXION",
-    subtitle: "Lack of Radiance",
+    title: "البشرة الباهتة",
+    subtitle: "غياب الإشراق",
     image: "/images/teint-terne.png",
-    alt: "Dull facial complexion",
-    description: "Skin revitalization and brightening",
-    benefits: ["Natural radiance", "Revitalized skin", "Improved texture"],
+    alt: "بشرة وجه باهتة",
+    description: "تنشيط البشرة وإشراقها",
+    benefits: ["إشراقة طبيعية", "بشرة منتعشة", "تحسين الملمس"],
     color: "from-yellow-100 to-amber-100",
   },
   {
     id: 4,
-    title: "ENLARGED PORES",
-    subtitle: "Uneven Texture",
+    title: "المسام الواسعة",
+    subtitle: "ملمس غير متجانس",
     image: "/images/pores-dilates.png",
-    alt: "Enlarged pores on the skin",
-    description: "Pore tightening and texture smoothing",
-    benefits: ["Tightened pores", "Smooth texture", "Refined skin"],
+    alt: "مسام واسعة على البشرة",
+    description: "تضييق المسام وتنعيم الملمس",
+    benefits: ["مسام أضيق", "ملمس ناعم", "بشرة منقّاة"],
     color: "from-blue-100 to-cyan-100",
   },
 ]
@@ -145,13 +145,13 @@ export function SkinProblemsGallery() {
         >
           {isAutoPlaying ? (
             <>
-              <Pause className="h-4 w-4 mr-2" />
-              Pause
+              <Pause className="h-4 w-4 ml-2" />
+              إيقاف مؤقت
             </>
           ) : (
             <>
-              <Play className="h-4 w-4 mr-2" />
-              Auto-scroll
+              <Play className="h-4 w-4 ml-2" />
+              تمرير تلقائي
             </>
           )}
         </Button>
@@ -226,7 +226,7 @@ export function SkinProblemsGallery() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                   {/* Floating elements */}
-                  <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-4 group-hover:translate-x-0">
+                  <div className="absolute top-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-4 group-hover:translate-x-0">
                     <div className="bg-white/20 backdrop-blur-sm rounded-full p-2">
                       <Sparkles className="h-5 w-5 text-white" />
                     </div>
@@ -279,7 +279,7 @@ export function SkinProblemsGallery() {
       {/* Floating treatment indicator */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
         <div className="bg-teal-500 text-white px-4 py-2 rounded-full text-sm font-medium shadow-lg animate-pulse">
-          ✨ Microneedling Treatment
+          ✨ علاج الميكرونيدلينغ
         </div>
       </div>
     </div>

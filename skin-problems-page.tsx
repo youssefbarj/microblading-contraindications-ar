@@ -7,11 +7,10 @@ export default function SkinProblemsPage() {
         {/* Header section - no top spacing */}
         <div className="text-center mb-6 max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4 leading-tight">
-            The Problems Your Clients Want to Solve
+            المشاكل التي ترغب عميلاتكِ في حلّها
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed">
-            <em className="italic">Microneedling</em> is used to effectively treat many
-            skin imperfections such as:
+            يُستخدم <em className="italic">الميكرونيدلينغ</em> لعلاج العديد من عيوب البشرة بفعالية، مثل:
           </p>
         </div>
 

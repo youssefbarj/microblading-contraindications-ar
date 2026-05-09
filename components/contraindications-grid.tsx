@@ -6,67 +6,67 @@ import Image from "next/image"
 const contraindications = [
   {
     id: 1,
-    title: "RECENT SCARS",
+    title: "ندوب حديثة",
     image: "/images/cicatrices-inflammees.png",
     description:
-      "Recent or inflamed scars present fragile and unstable skin. The microblading process could worsen inflammation, delay healing, and create infectious complications.",
-    category: "Healing",
+      "تكون الندوب الحديثة أو الملتهبة هشّة وغير مستقرة. وقد تؤدي عملية الميكروبليدنغ إلى تفاقم الالتهاب، وتأخير الالتئام، والتسبب في مضاعفات معدية.",
+    category: "الالتئام",
   },
   {
     id: 2,
-    title: "HEAVY MEDICATIONS",
+    title: "أدوية ثقيلة",
     image: "/images/traitements-medicaux.png",
     description:
-      "Treatments such as chemotherapy, anticoagulants, corticosteroids, and Roaccutane affect the skin's healing capacity and can cause excessive bleeding or unpredictable reactions.",
-    category: "Medications",
+      "تؤثر علاجات مثل العلاج الكيميائي ومضادات التخثر والكورتيكوستيرويدات والروكوتان على قدرة البشرة على الالتئام، وقد تتسبب في نزيف مفرط أو ردود فعل غير متوقعة.",
+    category: "الأدوية",
   },
   {
     id: 3,
-    title: "DERMATOLOGICAL CONDITIONS",
+    title: "أمراض جلدية",
     image: "/images/deficits-immunitaires.png",
     description:
-      "Conditions such as eczema, psoriasis, or dermatitis create a compromised skin barrier. Microblading can trigger inflammatory flare-ups and compromise pigment retention.",
-    category: "Dermatology",
+      "تُضعف حالات مثل الإكزيما أو الصدفية أو التهاب الجلد حاجز البشرة. وقد يُحفّز الميكروبليدنغ نوبات التهابية ويُضعف ثبات الصبغة.",
+    category: "الأمراض الجلدية",
   },
   {
     id: 4,
-    title: "EYE DISORDERS",
+    title: "اضطرابات العين",
     image: "/images/troubles-oculaires.png",
     description:
-      "Eye infections or inflammation in the eyebrow area can spread during microblading. The proximity to the eyes requires perfectly healthy skin to avoid complications.",
-    category: "Ophthalmology",
+      "قد تنتشر التهابات العين أو الالتهابات في منطقة الحاجب أثناء الميكروبليدنغ. ويتطلب القرب من العينين بشرة سليمة تماماً لتجنب أي مضاعفات.",
+    category: "طب العيون",
   },
   {
     id: 5,
-    title: "DIABETES & HEART DISEASE",
+    title: "داء السكري وأمراض القلب",
     image: "/images/diabete-cardiaque.png",
     description:
-      "Diabetes significantly slows healing and increases the risk of infection. Heart disease can be aggravated by treatment stress and bleeding risks.",
-    category: "Chronic Conditions",
+      "يُبطئ داء السكري الالتئام بشكل ملحوظ ويزيد من خطر العدوى. كما يمكن أن تتفاقم أمراض القلب بسبب إجهاد العلاج ومخاطر النزيف.",
+    category: "الأمراض المزمنة",
   },
   {
     id: 6,
-    title: "COMPONENT ALLERGIES",
+    title: "حساسية تجاه المكونات",
     image: "/images/allergies-composants.png",
     description:
-      "Allergies to iodine, nickel, latex, or other pigment components can cause severe reactions, significant swelling, and permanent scarring in the treated area.",
-    category: "Allergies",
+      "قد تؤدي الحساسية تجاه اليود أو النيكل أو اللاتكس أو غيرها من مكونات الصبغات إلى ردود فعل شديدة، وتورّم ملحوظ، وندوب دائمة في المنطقة المعالَجة.",
+    category: "الحساسية",
   },
   {
     id: 7,
-    title: "IMMUNE DEFICIENCIES",
+    title: "نقص المناعة",
     image: "/images/maladies-dermatologiques.png",
     description:
-      "A weakened immune system (HIV, organ transplants, immunosuppressive treatments) cannot effectively fight infections and seriously compromises the healing process.",
-    category: "Immunology",
+      "لا يستطيع الجهاز المناعي الضعيف (فيروس نقص المناعة البشرية، زراعة الأعضاء، الأدوية المثبطة للمناعة) مقاومة العدوى بفعالية، ويُعرّض عملية الالتئام للخطر بشكل جدي.",
+    category: "علم المناعة",
   },
   {
     id: 8,
-    title: "PREGNANCY & NURSING",
+    title: "الحمل والرضاعة",
     image: "/images/grossesse-allaitement.webp",
     description:
-      "During pregnancy and nursing, hormonal changes affect healing and pigment retention. Infection risks can also affect the baby's health.",
-    category: "Maternity",
+      "خلال فترتي الحمل والرضاعة، تؤثر التغيرات الهرمونية على الالتئام وثبات الصبغة. كما يمكن أن تطال مخاطر العدوى صحة الطفل.",
+    category: "الأمومة",
   },
 ]
 
@@ -127,13 +127,13 @@ export default function ContraindicationsGrid() {
           onMouseEnter={handleCardHover}
         >
           {showHints && !hasInteracted && (
-            <div className="absolute top-3 left-3 z-10 opacity-50 transition-opacity duration-200 group-hover:opacity-0">
-              <Image src="/images/cursor-icon.png" alt="Hover hint" width={20} height={20} className="drop-shadow-md" />
+            <div className="absolute top-3 right-3 z-10 opacity-50 transition-opacity duration-200 group-hover:opacity-0">
+              <Image src="/images/cursor-icon.png" alt="تلميح للتمرير" width={20} height={20} className="drop-shadow-md" />
             </div>
           )}
 
-          <div className="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full z-10 transition-transform duration-200 group-hover:scale-110">
-            WARNING
+          <div className="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full z-10 transition-transform duration-200 group-hover:scale-110">
+            تحذير
           </div>
 
           <div className="relative h-64 overflow-hidden bg-gradient-to-br from-red-50 to-red-100">
@@ -171,7 +171,7 @@ export default function ContraindicationsGrid() {
                     />
                   </svg>
                 </div>
-                <h4 className="text-lg font-bold mb-2">Why is this a contraindication?</h4>
+                <h4 className="text-lg font-bold mb-2">لماذا يُعدّ هذا من موانع الاستعمال؟</h4>
               </div>
               <p className="text-sm leading-relaxed text-white text-opacity-90">{item.description}</p>
             </div>

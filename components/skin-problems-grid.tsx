@@ -7,42 +7,42 @@ import Image from "next/image"
 const skinProblems = [
   {
     id: 1,
-    title: "MILD ACNE",
-    subtitle: "Skin Imperfections",
+    title: "حب الشباب الخفيف",
+    subtitle: "عيوب البشرة",
     image: "/images/acne-legere.png",
-    alt: "Mild acne on the face",
+    alt: "حب الشباب الخفيف على الوجه",
     description:
-      "Pores become clogged with excess sebum and dead cells, creating inflammation and visible imperfections that can leave permanent scars.",
+      "تنسدّ المسام بفعل فائض الزهم والخلايا الميتة، فتظهر التهابات وعيوب واضحة قد تترك ندوباً دائمة.",
     color: "from-red-100 to-pink-100",
   },
   {
     id: 2,
-    title: "PIGMENTATION SPOTS",
-    subtitle: "Hyperpigmentation",
+    title: "بقع التصبّغ",
+    subtitle: "فرط التصبّغ",
     image: "/images/taches-pigmentaires.png",
-    alt: "Pigmentation spots on the skin",
+    alt: "بقع التصبّغ على البشرة",
     description:
-      "Overproduction of melanin creates darker areas on the skin, resulting in an uneven and dull complexion that prematurely ages the face.",
+      "يؤدي الإفراط في إنتاج الميلانين إلى ظهور مناطق داكنة على البشرة، مما يخلق لوناً غير متجانس وباهتاً يُسرّع شيخوخة الوجه.",
     color: "from-amber-100 to-orange-100",
   },
   {
     id: 3,
-    title: "DULL COMPLEXION",
-    subtitle: "Lack of Radiance",
+    title: "البشرة الباهتة",
+    subtitle: "غياب الإشراق",
     image: "/images/teint-terne.png",
-    alt: "Dull facial complexion",
+    alt: "بشرة وجه باهتة",
     description:
-      "The buildup of dead cells and slowed blood circulation result in tired, lackluster skin with a rough texture that poorly absorbs skincare products.",
+      "يؤدي تراكم الخلايا الميتة وبطء الدورة الدموية إلى بشرة متعبة وفاقدة للحيوية، ذات ملمس خشن لا يمتصّ منتجات العناية بشكل جيد.",
     color: "from-yellow-100 to-amber-100",
   },
   {
     id: 4,
-    title: "ENLARGED PORES",
-    subtitle: "Uneven Texture",
+    title: "المسام الواسعة",
+    subtitle: "ملمس غير متجانس",
     image: "/images/pores-dilates.png",
-    alt: "Enlarged pores on the skin",
+    alt: "مسام واسعة على البشرة",
     description:
-      "With age and excess sebum, pores enlarge and become visible, creating a grainy texture that accumulates impurities and causes makeup to wear poorly.",
+      "مع التقدم في العمر وفائض الزهم، تتسع المسام وتصبح ظاهرة، فتمنح البشرة ملمساً خشناً يجمع الشوائب ويُضعف ثبات المكياج. وتجدر الإشارة إلى أن البشرة الدهنية هي النوع السائد لدى النساء العربيات.",
     color: "from-blue-100 to-cyan-100",
   },
 ]
@@ -96,10 +96,10 @@ export function SkinProblemsGrid() {
             onMouseEnter={handleCardHover}
           >
             <div className="relative group">
-              {/* Cursor icon hint - top left */}
+              {/* Cursor icon hint - top right (RTL) */}
               {showHint && (
-                <div className="absolute top-4 left-4 z-10 opacity-50 group-hover:opacity-0 transition-opacity duration-300">
-                  <Image src="/images/cursor-icon.png" alt="Hover hint" width={24} height={24} className="w-6 h-6" />
+                <div className="absolute top-4 right-4 z-10 opacity-50 group-hover:opacity-0 transition-opacity duration-300">
+                  <Image src="/images/cursor-icon.png" alt="تلميح للتمرير" width={24} height={24} className="w-6 h-6" />
                 </div>
               )}
 
@@ -119,7 +119,7 @@ export function SkinProblemsGrid() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                 {/* Floating elements */}
-                <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-4 group-hover:translate-x-0">
+                <div className="absolute top-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-4 group-hover:translate-x-0">
                   <div className="bg-white/20 backdrop-blur-sm rounded-full p-2">
                     <Sparkles className="h-5 w-5 text-white" />
                   </div>
